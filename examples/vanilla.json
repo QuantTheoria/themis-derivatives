@@ -1,0 +1,1 @@
+{"schema_version":"1","operation":"black_scholes","request":{"kind":"call","spot":100,"strike":100,"years":1,"rate":0.03,"carry":0.03,"volatility":0.2}}

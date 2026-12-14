@@ -1,0 +1,1 @@
+{"schema_version":"1","operation":"price","request":{"valuation":"2025-01-01","market":{"spot":100,"rate":0.03,"dividend":0.01,"volatility":0.2},"product":{"kind":"call","fixing":"2026-01-01","payment":"2026-02-01","strike":100,"quantity":10}}}

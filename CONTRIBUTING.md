@@ -1,0 +1,3 @@
+# Contributing
+
+Use a virtual environment and `python -m pip install -e ".[dev]"`. Run `python -m pytest -q`. Each new model or payoff must document units, domain, date conventions and unsupported inputs, and include independent mathematical tests and synthetic examples. Use small pull requests, reproducible seeds for future stochastic tests and transparent numerical tolerances. Only contribute code and data you have rights to share under the project's approved license. Do not submit proprietary contracts, market feeds, keys or legacy source. Report calculation defects with a minimal synthetic reproducer, expected and actual results and environment details.
